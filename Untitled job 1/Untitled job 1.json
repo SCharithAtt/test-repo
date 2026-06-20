@@ -1,0 +1,33 @@
+{
+  "name" : "Untitled job 1",
+  "jobMode" : "SCRIPT",
+  "description" : "",
+  "role" : "arn:aws:iam::041340500185:role/aws-glue-full-access",
+  "executionProperty" : {
+    "maxConcurrentRuns" : 1
+  },
+  "command" : {
+    "name" : "pythonshell",
+    "scriptLocation" : "s3://aws-glue-assets-041340500185-eu-north-1/scripts/sample.py",
+    "pythonVersion" : "3.9"
+  },
+  "defaultArguments" : {
+    "--enable-job-insights" : "false",
+    "--job-language" : "python",
+    "--TempDir" : "s3://aws-glue-assets-041340500185-eu-north-1/temporary/",
+    "--enable-observability-metrics" : "false",
+    "--enable-glue-datacatalog" : "true",
+    "library-set" : "none"
+  },
+  "maxRetries" : 0,
+  "allocatedCapacity" : 0,
+  "timeout" : 2880,
+  "maxCapacity" : 0.0625,
+  "glueVersion" : "3.0",
+  "sourceControlDetails" : {
+    "provider" : "GITHUB",
+    "repository" : "test-repo",
+    "branch" : "main",
+    "folder" : "Untitled job 1"
+  }
+}
